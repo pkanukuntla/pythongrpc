@@ -1,0 +1,402 @@
+[
+  {
+    "timestamp": "2025-10-06T03:19:40.517038",
+    "batch_number": 1,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.3782,
+    "server_time_sec": 0.0346,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:40.813573",
+    "batch_number": 2,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0825,
+    "server_time_sec": 0.039,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:41.093618",
+    "batch_number": 3,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0792,
+    "server_time_sec": 0.0445,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:41.393368",
+    "batch_number": 4,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0791,
+    "server_time_sec": 0.0441,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:41.699632",
+    "batch_number": 5,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.1028,
+    "server_time_sec": 0.0561,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:41.999523",
+    "batch_number": 6,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0846,
+    "server_time_sec": 0.0334,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:42.283672",
+    "batch_number": 7,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0813,
+    "server_time_sec": 0.0305,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:42.580005",
+    "batch_number": 8,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0814,
+    "server_time_sec": 0.0411,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:42.862557",
+    "batch_number": 9,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0797,
+    "server_time_sec": 0.0348,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:43.149128",
+    "batch_number": 10,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0827,
+    "server_time_sec": 0.04,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:43.441713",
+    "batch_number": 11,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0794,
+    "server_time_sec": 0.0308,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:43.732538",
+    "batch_number": 12,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0836,
+    "server_time_sec": 0.0355,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:44.013673",
+    "batch_number": 13,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0798,
+    "server_time_sec": 0.0414,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:44.308579",
+    "batch_number": 14,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0932,
+    "server_time_sec": 0.0513,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:44.596015",
+    "batch_number": 15,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0801,
+    "server_time_sec": 0.0408,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:44.875293",
+    "batch_number": 16,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0733,
+    "server_time_sec": 0.0297,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:45.174472",
+    "batch_number": 17,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0928,
+    "server_time_sec": 0.051,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:45.472701",
+    "batch_number": 18,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0876,
+    "server_time_sec": 0.045,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:45.774429",
+    "batch_number": 19,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0891,
+    "server_time_sec": 0.0427,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:46.080262",
+    "batch_number": 20,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0945,
+    "server_time_sec": 0.052,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:46.360844",
+    "batch_number": 21,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0793,
+    "server_time_sec": 0.0454,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:46.660639",
+    "batch_number": 22,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0952,
+    "server_time_sec": 0.053,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:46.953225",
+    "batch_number": 23,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.088,
+    "server_time_sec": 0.0391,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:47.242888",
+    "batch_number": 24,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0793,
+    "server_time_sec": 0.0337,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:47.528444",
+    "batch_number": 25,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0796,
+    "server_time_sec": 0.035,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:47.814168",
+    "batch_number": 26,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.082,
+    "server_time_sec": 0.0407,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:48.100982",
+    "batch_number": 27,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0715,
+    "server_time_sec": 0.0305,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:48.395611",
+    "batch_number": 28,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0803,
+    "server_time_sec": 0.0375,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:48.680307",
+    "batch_number": 29,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0796,
+    "server_time_sec": 0.035,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:48.962245",
+    "batch_number": 30,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0804,
+    "server_time_sec": 0.0354,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:49.249796",
+    "batch_number": 31,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0855,
+    "server_time_sec": 0.0347,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:49.560893",
+    "batch_number": 32,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0955,
+    "server_time_sec": 0.0391,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:49.928256",
+    "batch_number": 33,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.1629,
+    "server_time_sec": 0.0695,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:50.209512",
+    "batch_number": 34,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0801,
+    "server_time_sec": 0.0409,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:50.497049",
+    "batch_number": 35,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.081,
+    "server_time_sec": 0.0325,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:50.783255",
+    "batch_number": 36,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0832,
+    "server_time_sec": 0.0349,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:51.072453",
+    "batch_number": 37,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.074,
+    "server_time_sec": 0.0319,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:51.361156",
+    "batch_number": 38,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0798,
+    "server_time_sec": 0.039,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:51.643805",
+    "batch_number": 39,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0791,
+    "server_time_sec": 0.031,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:51.925126",
+    "batch_number": 40,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0788,
+    "server_time_sec": 0.0415,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:52.221310",
+    "batch_number": 41,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.089,
+    "server_time_sec": 0.0351,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:52.511337",
+    "batch_number": 42,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0793,
+    "server_time_sec": 0.0439,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:52.796638",
+    "batch_number": 43,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0818,
+    "server_time_sec": 0.0344,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:53.088157",
+    "batch_number": 44,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0894,
+    "server_time_sec": 0.0409,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:53.392259",
+    "batch_number": 45,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0947,
+    "server_time_sec": 0.0351,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:53.689527",
+    "batch_number": 46,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0911,
+    "server_time_sec": 0.0492,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:53.996540",
+    "batch_number": 47,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0952,
+    "server_time_sec": 0.0513,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:54.278033",
+    "batch_number": 48,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0799,
+    "server_time_sec": 0.0343,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:54.575046",
+    "batch_number": 49,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0952,
+    "server_time_sec": 0.0538,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-10-06T03:19:54.861490",
+    "batch_number": 50,
+    "records_sent": 1000,
+    "round_trip_time_sec": 0.0797,
+    "server_time_sec": 0.0305,
+    "status": "success"
+  }
+]

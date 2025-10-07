@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package patients;
+
+message Patient {
+  string patient_id = 1;
+  string first_name = 2;
+  string last_name = 3;
+  string gender = 4;
+  string dob = 5;
+  string email = 6;
+  string phone_number = 7;
+  string address = 8;
+  string city = 9;
+  string state = 10;
+  string zip_code = 11;
+  string country = 12;
+  string ssn = 13;
+  string blood_type = 14;
+  float height_cm = 15;
+  float weight_kg = 16;
+  float bmi = 17;
+  string smoker = 18;
+  string alcohol_consumption = 19;
+  string exercise_frequency = 20;
+  int32 chronic_conditions = 21;
+  int32 medications = 22;
+  string allergies = 23;
+  string insurance_provider = 24;
+  string insurance_policy_number = 25;
+  string last_visit = 26;
+  string next_appointment = 27;
+}
+
+message PatientBatch {
+  repeated Patient patients = 1;
+}
+
+message BatchResponse {
+  string message = 1;
+  int32 received_count = 2;
+  float server_time_sec = 3;
+}
+
+service PatientService {
+  rpc SendBatch (PatientBatch) returns (BatchResponse);
+}
